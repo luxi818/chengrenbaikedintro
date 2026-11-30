@@ -1,6 +1,6 @@
-# 成人百科介绍页 V2 — 深色杂志风
+# 成人百科介绍页 — 深色杂志风
 
-本版是独立的新布局，保留第一版文件。官网入口：https://chengrenbaike.com/
+本版是独立的新布局，保留文件。官网入口：https://chengrenbaike.com/
 
 ## 文件
 - index.html：页面结构、正文、七大内容分类与十条 FAQ
